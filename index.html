@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Todo's</title>
+  <meta name="theme-color" content="#1b1b1b">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Daily Todo’s</h1>
+
+    <form id="addForm" class="add-form" autocomplete="off">
+      <input type="text" id="taskInput" placeholder="Add a task" aria-label="Add a task" maxlength="120">
+      <button type="submit" class="add-btn">Add Task</button>
+    </form>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <ul id="taskList" class="tasks"></ul>
+
+    <p class="footer">To-Do List App · © 2026</p>
+    <div class="home-bar"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
